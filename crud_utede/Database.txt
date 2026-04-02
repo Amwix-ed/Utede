@@ -1,0 +1,19 @@
+CREATE DATABASE utede;
+USE utede;
+
+CREATE TABLE usuarios (
+    id_usuarios INT AUTO_INCREMENT PRIMARY KEY,
+    identificacion VARCHAR(20),
+    apellidos VARCHAR(100),
+    nombres VARCHAR(100),
+    usuario VARCHAR(50) UNIQUE,
+    clavehash VARCHAR(255)
+);
+
+CREATE TABLE estudiantes (
+    id_estudiantes INT AUTO_INCREMENT PRIMARY KEY,
+    identificacion VARCHAR(20),
+    apellidos VARCHAR(100),
+    nombres VARCHAR(100),
+    email VARCHAR(100)
+);
